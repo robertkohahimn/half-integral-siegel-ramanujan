@@ -1465,13 +1465,13 @@ $M(D, \delta) \coloneqq (\det T)^{k/2 - 3/4}\exp\bigl((\log 2 + \delta)\frac{\lo
 For $|D|$ sufficiently large that the $o_{F,N}(1)$ term in~\eqref{eq:thm4-ms} is at most $\delta/2$,
 Markov's inequality (formally verified constructively in \texttt{constructive\_markov\_bound},
 \texttt{almost\_all\_resnikoff\_saldana\_bound}, and \texttt{exceptional\_decay\_exponent}) gives
-\[
+\begin{align*}
   \frac{|\mathcal{E}_F(D, \delta)|}{h(D)}
-  \;\le\; \frac{\frac{1}{h(D)}\sum_{[T]\in\Cl(D)} |a_F(T)|^2}{M(D, \delta)^2}
-  \;\ll_{F,N}\; \exp\!\left(\bigl(2(\log 2 + \tfrac{\delta}{2}) - 2(\log 2 + \delta)\bigr)
+  &\;\le\; \frac{\frac{1}{h(D)}\sum_{[T]\in\Cl(D)} |a_F(T)|^2}{M(D, \delta)^2}\\
+  &\;\ll_{F,N}\; \exp\!\left(\bigl(2(\log 2 + \tfrac{\delta}{2}) - 2(\log 2 + \delta)\bigr)
     \frac{\log|D|}{\log\log(3|D|)}\right)
   \;=\; \exp\!\left(-\delta\,\frac{\log|D|}{\log\log(3|D|)}\right),
-\]
+\end{align*}
 establishing~\eqref{eq:thm4-exc} and completing the proof of Theorem~\ref{thm:4}. \qed
 
 \section{Proof of Theorem~\ref{thm:5}: Saito--Kurokawa Trichotomy, Siegel QUE, and Spin Galois Compatibility}\label{sec:thm5}
@@ -1492,12 +1492,12 @@ for all primitive $T$ (both fundamental and non-fundamental).
 
 For general content $c(T) \ge 1$, applying~\eqref{eq:thm1-holo} to each summand in~\eqref{eq:maass-rel}
 yields
-\[
+\begin{align*}
   d^{k - 1} \left|c_g\!\left(\frac{4\det T}{d^2}\right)\right|
-  \;\ll_F\; d^{k - 1} \left(\frac{\det T}{d^2}\right)^{k/2 - 3/4}
-    \exp\!\left(\left(\frac{\log 2}{2} + o_F(1)\right)\frac{\log\det T}{\log\log(3\det T)}\right)
-  \;=\; d^{1/2}\, (\det T)^{k/2 - 3/4}\exp(\cdots)
-\]
+  &\;\ll_F\; d^{k - 1} \left(\frac{\det T}{d^2}\right)^{k/2 - 3/4}
+    \exp\!\left(\left(\frac{\log 2}{2} + o_F(1)\right)\frac{\log\det T}{\log\log(3\det T)}\right)\\
+  &\;=\; d^{1/2}\, (\det T)^{k/2 - 3/4}\exp\!\left(\left(\frac{\log 2}{2} + o_F(1)\right)\frac{\log\det T}{\log\log(3\det T)}\right)
+\end{align*}
 (exponent identity $(k - 1) - 2(k/2 - 3/4) = 1/2$ verified in \texttt{sk\_divisor\_term\_exponent}).
 Summing over $d \mid c(T)$ by setting $e = c(T)/d$ gives
 \[
@@ -1690,15 +1690,17 @@ All code and formalizations are publicly archived at
   the algebraic core of concavity sub-additivity, the five-convention normalization gap, all-degree
   $\SO(2g+1)$ Arthur-partition outer-layer parity conservation, strict $\Sp_{2m}$ descent,
   inductive determinant conservation, list-level duplicate-$\tau$ deduplication
-  (\texttt{duplicate\_tau\_reduction\_invariants}), exact unramified and ramified $\SO(5)$ adjoint
-  trace floors (\texttt{so5\_adjoint\_trace\_lower\_bound},
-  \texttt{so5\_adjoint\_ramified\_monodromy\_floor}), degree-$8$ Bessel constant halving,
+  (\texttt{duplicate\_\allowbreak tau\_\allowbreak reduction\_\allowbreak invariants}), exact unramified and ramified $\SO(5)$ adjoint
+  trace floors (\texttt{so5\_\allowbreak adjoint\_\allowbreak trace\_\allowbreak lower\_\allowbreak bound},
+  \texttt{so5\_\allowbreak adjoint\_\allowbreak ramified\_\allowbreak monodromy\_\allowbreak floor}), degree-$8$ Bessel constant halving,
   constructive Cauchy-product binomial bounds for both Sugano generating series
-  (\texttt{sugano\_spinor\_h\_l0\_bound}, \texttt{sugano\_standard\_h\_0m\_bound},
-  \texttt{sugano\_dual\_exponents\_and\_rms}), finite-group Fourier inversion and Parseval saving,
+  (\texttt{sugano\_\allowbreak spinor\_\allowbreak h\_\allowbreak l0\_\allowbreak bound},
+  \texttt{sugano\_\allowbreak standard\_\allowbreak h\_\allowbreak 0m\_\allowbreak bound},
+  \texttt{sugano\_\allowbreak dual\_\allowbreak exponents\_\allowbreak and\_\allowbreak rms}), finite-group Fourier inversion and Parseval saving,
   constructive Markov exceptional-set bounds and super-polynomial decay, and the Saito--Kurokawa
   primitive/imprimitive scaling, non-vacuous $p \ge 37$ non-temperedness thresholds
-  (\texttt{sk\_nontempered\_prime\_threshold}, \texttt{sk\_nontempered\_ordered\_ring}), and
+  (\texttt{sk\_\allowbreak nontempered\_\allowbreak prime\_\allowbreak threshold},
+  \texttt{sk\_\allowbreak nontempered\_\allowbreak ordered\_\allowbreak ring}), and
   $p \ge 7$ sharpness dominance. An exhaustive \texttt{\#print axioms} audit across all $95$ public
   theorems confirms strictly standard constructive axioms (\texttt{propext} and \texttt{Quot.sound}
   only; zero \texttt{Classical.choice}, with $48/95$ zero-axiom theorems, $26$ \texttt{[propext]},
